@@ -1,8 +1,8 @@
 publiccodeYmlVersion: 0.4.0
 name: jme-cdct-segregated-consumer-example
 applicationSuite: JME
-softwareVersion: 16.2.0
-releaseDate: 2026-12-06
+softwareVersion: 16.3.0
+releaseDate: 2026-12-08
 url: "https://github.com/jme-admin-ch/jme-cdct-segregated-consumer-example.git"
 landingURL: "https://github.com/jme-admin-ch/jme"
 platforms:
